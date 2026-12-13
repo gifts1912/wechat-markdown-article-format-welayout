@@ -1,0 +1,44 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "welayout",
+  "displayName": "WeChat Markdown & Article Format · WeLayout",
+  "version": "0.1.0",
+  "description": "WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML with inline styles, lists and code the editor keeps, links as notes and a check for stripped markup. Preview, then copy in one click.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Use WeLayout in the current workspace",
+    "Run WeLayout on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/welayout.html",
+  "repository": "https://github.com/zhiyuanvision-lang/wechat-markdown-article-format-welayout",
+  "license": "MIT",
+  "keywords": [
+    "公众号排版",
+    "markdown转公众号",
+    "微信公众号排版",
+    "微信公众号",
+    "公众号",
+    "微信排版",
+    "markdown排版",
+    "wechat markdown",
+    "wechat article format",
+    "wechat",
+    "wechat official account",
+    "markdown",
+    "word to html",
+    "inline css",
+    "newsletter",
+    "blog",
+    "deepseek",
+    "mcp",
+    "welayout",
+    "秀米",
+    "135编辑器",
+    "mdnice"
+  ]
+}

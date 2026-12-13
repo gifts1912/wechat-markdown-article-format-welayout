@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "welayout": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "wechat-markdown-article-format-welayout-mcp@0.1.0",
+        "mcp"
+      ]
+    }
+  }
+}
