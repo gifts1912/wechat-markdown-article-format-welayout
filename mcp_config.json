@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "wechat-markdown-article-format-welayout-mcp@0.1.0",
+        "wechat-markdown-article-format-welayout-mcp@0.1.2",
         "mcp"
       ]
     }

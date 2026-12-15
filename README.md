@@ -41,7 +41,7 @@ Word 稿直接读 OOXML：标题样式（含“标题 1”和大纲级别；用�
 | --- | --- |
 | 命令行 | `welayout format 稿件.md [--out x.html] [--accent "#07c160"] [--font-size 15] [--links keep] [--local-images embed] [--no-write] [--json]`；`welayout check x.html [--json]`（有错误时退出码 1） |
 | MCP 工具 | `welayout_format_article`（默认只回摘要，`includeHtml` 才带全文）、`welayout_check_html`、`welayout_open_preview` |
-| 本机页面 | 粘贴 Markdown 或打开 .md/.docx → 预览 → “复制到公众号”（写入 `text/html` 剪贴板项）或下载 .html；`?demo=1` 打开示例 |
+| 本机页面 | 粘贴 Markdown 或打开 .md/.docx → 预览 → “复制到公众号”（写入 `text/html` 剪贴板项）或下载 .html；`?demo=1` 打开示例。内置示例稿不开通 Pro（不登录也行）就能看到完整的预览和检查结果；复制、下载和排自己的稿件需要 Pro |
 | DeepSeek Harness | 技能 `welayout`（调用随包命令行）、右侧栏标签页（在稿件上打开即自动排版）、`/welayout` 指令 |
 
 写出文件后会回读核对：文件内容、正文与结果一致、规则检查无错误、导出图片大小一致。
@@ -51,7 +51,7 @@ Word 稿直接读 OOXML：标题样式（含“标题 1”和大纲级别；用�
 | 部分 | 文件 |
 | --- | --- |
 | 排版核心 | `src/core/`：`markdown.ts`（markdown-it → 中间结构）、`docx.ts` + `zip.ts` + `xml.ts`（Word → 中间结构）、`render.ts` + `theme.ts` + `highlight.ts`（中间结构 → 公众号 HTML）、`check.ts`（公众号规则检查）、`images.ts`、`index.ts`（`convert`） |
-| 读写文件 | `src/work.ts`：读稿件、写 .wechat.html 和图片、回读核对、试用门禁 |
+| 读写文件 | `src/work.ts`：读稿件、写 .wechat.html 和图片、回读核对、Pro 门禁 |
 | 宿主入口 | `src/cli.ts`、`src/mcp.ts`、`src/server.ts` + `web/`、`packages/harness/`（DeepSeek Harness 插件） |
 | 账号、安装、发布 | `src/account.ts`、`src/install.ts`、`release.config.mjs`、`plugin.json`，全部来自云帆共享包 |
 | 测试 | `test/`：样例稿件由 `test/fixtures.ts` 现场生成（虚构内容）；`test/platform/` 是真宿主、真模型用例 |
