@@ -77,7 +77,7 @@
     "url": "https://zhiyuanv.com"
   },
   "homepage": "https://zhiyuanv.com/welayout.html",
-  "repository": "https://github.com/zhiyuanvision-lang/wechat-markdown-article-format-welayout",
+  "repository": "https://github.com/gifts1912/wechat-markdown-article-format-welayout",
   "packageNames": {
     "harness": "dsh-wechat-markdown-article-format-welayout",
     "mcp": "wechat-markdown-article-format-welayout-mcp"
