@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/welayout",
   "title": "WeChat Markdown & Article Format · WeLayout",
   "description": "WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML with.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "websiteUrl": "https://zhiyuanv.com/welayout.html",
   "icons": [
     {
@@ -12,14 +12,14 @@
     }
   ],
   "repository": {
-    "url": "https://gitlab.com/zhiyuanv/WeLayout",
-    "source": "gitlab"
+    "url": "https://github.com/gifts1912/wechat-markdown-article-format-welayout",
+    "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "wechat-markdown-article-format-welayout-mcp",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "transport": {
         "type": "stdio"
       },
