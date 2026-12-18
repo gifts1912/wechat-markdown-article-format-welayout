@@ -6,6 +6,7 @@
   "displayNameMiniZh": "公众号排版·WeLayout",
   "description": "WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML with inline styles, lists and code the editor keeps, links as notes and a check for stripped markup. Preview, then copy in one click.",
   "descriptionZh": "公众号排版与Markdown转公众号：把 Markdown 或 Word 稿转成样式全部内联的公众号 HTML，列表、引用、代码改用编辑器会保留的写法，外链转为文末参考链接，并检查会被过滤的写法；侧栏预览后一键复制，本机排版。",
+  "githubDescription": "WeChat article format & Markdown plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 公众号排版与Markdown转公众号插件：turn Markdown or Word into WeChat Official Account HTML with inline styles, preview, then copy in one click.",
   "capabilities": [
     "Convert Markdown or Word (.docx) into WeChat-ready HTML with every style inlined",
     "Write code highlighting, quotes and lists in forms the WeChat editor keeps, so pasting changes less",
