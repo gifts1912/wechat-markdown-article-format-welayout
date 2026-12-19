@@ -1,6 +1,21 @@
 # Changelog
 
-## Unreleased
+## 0.1.5 - 2026-12-19
+
+- DeepSeek Harness: after you copy a formatted article, the panel asks once whether you would star the project on GitHub ("Later" asks one more time after five more copies, then never again).
+- Word files from more programs now open: files saved as "Strict Open XML", and files whose XML is written differently from Word's (WPS, exports from other tools).
+- Word: text inside text boxes is kept (it used to be dropped), cells merged down a column stay merged, deleted table rows are left out, check boxes show as ☑ ☐, symbols from Wingdings and similar fonts are converted, superscript and subscript are kept, and numbered lists that take their numbering from a style are numbered.
+- Markdown: footnotes (`[^1]`) become superscript marks with a "注释" list at the end; front matter is read as YAML, so quoted, multi-line and colon-containing titles work.
+- Links inside a footnote are now listed under "参考链接" (they were numbered but missing from the list).
+- Tables: short cells such as "85 ms" or "1.2 MB" no longer break across two lines.
+- The pasted HTML starts and ends with an empty zero-height paragraph, so the WeChat editor does not merge the first heading or the closing notes into the paragraph the cursor was in.
+- Check: in-page links (`href="#..."`) and CSS variables (`var(--...)`) are reported.
+- Very long drafts (over a hundred thousand lines without blank lines) are laid out in about a second; they used to take ten minutes, and the MCP server did not answer meanwhile.
+- A picture, PDF or archive saved under a .md, .markdown or .txt name is reported as what it is instead of being laid out as text. Text files saved as UTF-16 with a byte-order mark (Notepad "Unicode") are read correctly.
+- An empty .docx, or a .docx that is not a Word file, is explained in plain words with what to do next.
+- The page shows a failure (cannot format, cannot read the file, free uses used up) in red instead of the same grey as progress text; errors and warnings in the check list are readable in dark mode.
+- VS Code: the extension is listed under "Formatters" instead of "Other".
+- Reading .docx now uses the open-source fflate (zip), saxes (XML) and dingbat-to-unicode packages instead of our own code; Markdown footnotes use markdown-it-footnote and front matter uses yaml.
 
 ## 0.1.4 (2026-12-17)
 

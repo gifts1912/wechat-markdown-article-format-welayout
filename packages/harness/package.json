@@ -1,8 +1,13 @@
 {
   "name": "dsh-wechat-markdown-article-format-welayout",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML with inline styles, lists and code the editor keeps, links as notes and a check for stripped markup. Preview, then copy in one click.",
   "homepage": "https://zhiyuanv.com/welayout.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/wechat-markdown-article-format-welayout.git",
+    "directory": "packages/harness"
+  },
   "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
   "license": "MIT",
   "keywords": [
