@@ -1,6 +1,8 @@
 # WeChat Markdown & Article Format · WeLayout
 
-WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML with inline styles, lists and code the editor keeps, links as notes and a check for stripped markup. Preview, then copy in one click.
+WeChat Markdown & Article Format · WeLayout: a WeChat article formatter for Word and Markdown. Convert Word to WeChat or Markdown to WeChat Official Account HTML: inline styles, highlighted code, lists and tables that survive the editor, footnotes and outside links as reference notes, images listed for upload, sidebar preview and one-click copy. Runs on your computer.
+
+公众号排版与Markdown转公众号 · WeLayout：微信公众号排版插件。Word稿（docx）和 Markdown 一键排版成公众号格式，发公众号不用再手动调：Word转公众号、微信排版、推文排版，代码高亮、代码块、列表、表格在公众号编辑器里不易走样，脚注和外链转文末参考链接，列出要上传的图片，右侧栏预览后一键复制；公众号排版工具在本机处理，文章不经过模型。
 
 ## Features
 

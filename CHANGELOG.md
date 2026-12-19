@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 - 2026-12-19
+
+- New plugin description on every store, and on the plugin page.
+
 ## 0.1.6 - 2026-12-19
 
 - The example view now offers "Open my Word draft": pick a .docx and see it laid out right away.

@@ -1,5 +1,7 @@
 # 公众号排版与Markdown转公众号 · WeLayout（`dsh-wechat-markdown-article-format-welayout`）
 
+公众号排版与Markdown转公众号 · WeLayout：微信公众号排版插件。Word稿（docx）和 Markdown 一键排版成公众号格式，发公众号不用再手动调：Word转公众号、微信排版、推文排版，代码高亮、代码块、列表、表格在公众号编辑器里不易走样，脚注和外链转文末参考链接，列出要上传的图片，右侧栏预览后一键复制；公众号排版工具在本机处理，文章不经过模型。
+
 **Word 稿也能直接排成公众号版式**，不用先转 Markdown：打开 .docx，右侧栏预览，一键复制到公众号后台。
 
 ![左边是 Word 原稿，右边是 WeLayout 排出的公众号版式](https://raw.githubusercontent.com/gifts1912/wechat-markdown-article-format-welayout/main/packages/harness/screenshots/00-word-compare-zh.png)

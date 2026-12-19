@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "welayout",
   "displayName": "WeChat Markdown & Article Format · WeLayout",
-  "version": "0.1.6",
-  "description": "WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML with inline styles, lists and code the editor keeps, links as notes and a check for stripped markup. Preview, then copy in one click.",
+  "version": "0.1.7",
+  "description": "WeChat article formatter: convert Word or Markdown to WeChat Official Account HTML with inline styles, highlighted code, lists and tables the editor keeps, links as reference notes, sidebar preview and one-click copy. Runs locally.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Use WeLayout in the current workspace",

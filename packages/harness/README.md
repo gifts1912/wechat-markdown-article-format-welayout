@@ -1,5 +1,7 @@
 # WeChat Markdown & Article Format · WeLayout (`dsh-wechat-markdown-article-format-welayout`)
 
+WeChat Markdown & Article Format · WeLayout: a WeChat article formatter for Word and Markdown. Convert Word to WeChat or Markdown to WeChat Official Account HTML: inline styles, highlighted code, lists and tables that survive the editor, footnotes and outside links as reference notes, images listed for upload, sidebar preview and one-click copy. Runs on your computer.
+
 **Word drafts go straight to the WeChat layout**, with no Markdown step: open a .docx, preview it in the sidebar, copy it into the WeChat editor.
 
 ![A Word draft on the left, the WeChat layout from WeLayout on the right](https://raw.githubusercontent.com/gifts1912/wechat-markdown-article-format-welayout/main/packages/harness/screenshots/00-word-compare-en.png)
