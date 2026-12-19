@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6 - 2026-12-19
+
+- The example view now offers "Open my Word draft": pick a .docx and see it laid out right away.
+- The plugin page in the market now starts with a Word-to-WeChat comparison picture.
+
 ## 0.1.5 - 2026-12-19
 
 - DeepSeek Harness: after you copy a formatted article, the panel asks once whether you would star the project on GitHub ("Later" asks one more time after five more copies, then never again).

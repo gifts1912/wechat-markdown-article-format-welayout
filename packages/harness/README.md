@@ -1,5 +1,11 @@
 # WeChat Markdown & Article Format · WeLayout (`dsh-wechat-markdown-article-format-welayout`)
 
+**Word drafts go straight to the WeChat layout**, with no Markdown step: open a .docx, preview it in the sidebar, copy it into the WeChat editor.
+
+![A Word draft on the left, the WeChat layout from WeLayout on the right](https://raw.githubusercontent.com/gifts1912/wechat-markdown-article-format-welayout/main/packages/harness/screenshots/00-word-compare-en.png)
+
+To try it: choose “Try Demo” on the welcome strip, then “Open my Word draft” to use your own file. Five of your own articles are free.
+
 Lay out Markdown or Word (.docx) articles for the WeChat Official Account editor inside DeepSeek Harness.
 
 - Every style inlined; lists written as marked paragraphs, code highlighted with non-breaking spaces, quotes as bordered sections, so the WeChat editor keeps them.
