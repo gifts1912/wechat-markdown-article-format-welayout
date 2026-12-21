@@ -11,6 +11,7 @@ To try it: choose “Try Demo” on the welcome strip, then “Open my Word draf
 Lay out Markdown or Word (.docx) articles for the WeChat Official Account editor inside DeepSeek Harness.
 
 - Every style inlined; lists written as marked paragraphs, code highlighted with non-breaking spaces, quotes as bordered sections, so the WeChat editor keeps them.
+- Formulas (LaTeX in Markdown, equations in Word) are typeset as graphics in the text color; `> [!NOTE]` and `::: tip` become callout boxes; Word list numbers appear as Word shows them.
 - Outside links become numbered reference notes; local and embedded images become numbered upload placeholders, exported to a folder.
 - Right sidebar: phone-width preview of any `.md` / `.docx` in the workspace and a “Copy to WeChat” button that copies the article as HTML.
 - The model can call the bundled `welayout format` / `welayout check` commands. Formatting runs on your computer and does not send the article to a model.

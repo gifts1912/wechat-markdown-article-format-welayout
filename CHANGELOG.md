@@ -1,5 +1,21 @@
 # Changelog
 
+## Unreleased
+
+## 0.1.11 (2026-12-21)
+
+- On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
+- Math: LaTeX formulas in Markdown (`$…$`, `$$…$$`, `\(…\)`, `\[…\]`) and Word equations are typeset as inline graphics the WeChat editor keeps, in the text color. A formula that cannot be read stays as text and is reported.
+- Markdown: GitHub alerts (`> [!NOTE]`) and `::: tip` boxes, `==highlight==`, and HTML inside the draft (centered blocks, image width, sub/superscript, tables, collapsible blocks) are laid out instead of showing up as raw markup. Comments are dropped; scripts, videos and the like are skipped and reported.
+- Markdown: subscript (`H~2~O`), superscript (`x^2^`), definition lists, `:smile:` emoji names and `++underline++` are laid out; ranges and powers such as `3~5` and `2^10` stay as typed.
+- Markdown: bold text that ends in Chinese punctuation (`**注意：**这里`) is bold; it used to show its asterisks.
+- Word: list numbers appear as Word shows them ("（一）", "第三条", "1.1", "①"), restart where Word restarts them, and automatically numbered headings keep their number. Bullets inside table cells are kept, and square bullets are laid out as task lists.
+- Word: underline, highlight, centered and right-aligned paragraphs, cell alignment, phonetic guides, the anchor part of links and the preview picture of embedded objects are kept. Table rows wrapped in content controls are no longer lost, and files whose main part has an unusual name open.
+- "参考链接", "注释" and the picture boxes follow the language of the article: English drafts get "Links", "Notes" and "Image 1".
+- Text files saved as GBK (Notepad "ANSI" on Chinese Windows) are read correctly, on the page as well as from the command line.
+- 15 more code languages are highlighted, among them properties, protobuf, http, less, scala and groovy.
+- Page: copying or downloading while the example is shown lays the example out and copies it in one click; buttons show when they have the keyboard focus and are disabled while a draft is being laid out; the button text is readable in the dark theme; screen readers get the right page language.
+
 ## 0.1.10 (2026-12-21)
 
 - Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
