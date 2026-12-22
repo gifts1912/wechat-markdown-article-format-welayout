@@ -6,7 +6,7 @@
 
 ![左边是 Word 原稿，右边是 WeLayout 排出的公众号版式](https://raw.githubusercontent.com/gifts1912/wechat-markdown-article-format-welayout/main/packages/harness/screenshots/00-word-compare-zh.png)
 
-想先试试：装好后点欢迎条上的“体验示例”，再点“打开我的 Word 稿”换成你自己的文件。可以免费排 5 篇自己的稿件。
+想先试试：装好后点欢迎条上的“体验示例”，再点“打开我的 Word 稿”换成你自己的文件。可以免费排 2 篇自己的稿件。
 
 在 DeepSeek Harness 里把 Markdown 或 Word（.docx）稿排成微信公众号后台可直接粘贴的样式。
 

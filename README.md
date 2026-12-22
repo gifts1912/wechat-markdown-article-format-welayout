@@ -50,7 +50,7 @@ Markdown 稿支持脚注（`[^1]`，排成上标和文末“注释”）、公�
 | --- | --- |
 | 命令行 | `welayout format 稿件.md [--out x.html] [--accent "#07c160"] [--font-size 15] [--links keep] [--local-images embed] [--no-write] [--json]`；`welayout check x.html [--json]`（有错误时退出码 1） |
 | MCP 工具 | `welayout_format_article`（默认只回摘要，`includeHtml` 才带全文）、`welayout_check_html`、`welayout_open_preview` |
-| 本机页面 | 粘贴 Markdown 或打开 .md/.docx → 预览 → “复制到公众号”（写入 `text/html` 剪贴板项）或下载 .html；`?demo=1` 打开示例。没有 Pro 时可以免费排 5 篇自己的稿件，无需登录，同一篇两小时内反复排、检查、复制、下载都算同一次，内置示例不计次。用完后排新的稿件需要 Pro，内置示例仍能看到预览和检查结果 |
+| 本机页面 | 粘贴 Markdown 或打开 .md/.docx → 预览 → “复制到公众号”（写入 `text/html` 剪贴板项）或下载 .html；`?demo=1` 打开示例。没有 Pro 时可以免费排 2 篇自己的稿件，无需登录，同一篇两小时内反复排、检查、复制、下载都算同一次，内置示例不计次。用完后排新的稿件需要 Pro，内置示例仍能看到预览和检查结果 |
 | DeepSeek Harness | 技能 `welayout`（调用随包命令行）、右侧栏标签页（在稿件上打开即自动排版）、`/welayout` 指令 |
 
 写出文件后会回读核对：文件内容、正文与结果一致、规则检查无错误、导出图片大小一致。
