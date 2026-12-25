@@ -19,3 +19,5 @@
 安装：`dsh plugin --profile desktop add dsh-wechat-markdown-article-format-welayout`（Web 版用 `--profile web`），然后重启 DeepSeek Harness。
 
 主页：https://zhiyuanv.com/welayout.html
+
+点右侧栏的“+”，再点 **WeLayout** 卡片，不用先打开文件就能进来。

@@ -19,3 +19,5 @@ Lay out Markdown or Word (.docx) articles for the WeChat Official Account editor
 Install: `dsh plugin --profile desktop add dsh-wechat-markdown-article-format-welayout` (or `--profile web`), then restart DeepSeek Harness.
 
 Homepage: https://zhiyuanv.com/welayout.html
+
+To open it without a file, click “+” in the right sidebar and pick the **WeLayout** card.
