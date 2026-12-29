@@ -4,6 +4,8 @@ WeChat Markdown & Article Format · WeLayout: a WeChat article formatter for Wor
 
 公众号排版与Markdown转公众号 · WeLayout：微信公众号排版插件。Word稿（docx）和 Markdown 一键排版成公众号格式，发公众号不用再手动调：Word转公众号、微信排版、推文排版，代码高亮、代码块、列表、表格在公众号编辑器里不易走样，脚注和外链转文末参考链接，列出要上传的图片，右侧栏预览后一键复制；公众号排版工具在本机处理，文章不经过模型。
 
+![WeLayout Live UI Demo](https://www.zhiyuanv.com/gifs/demo-welayout-en.gif)
+
 ## Features
 
 - Convert Markdown or Word (.docx) into WeChat-ready HTML with every style inlined
@@ -154,3 +156,6 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+![公众号排版·WeLayout 真实界面演示](https://www.zhiyuanv.com/gifs/demo-welayout-zh.gif)
