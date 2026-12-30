@@ -9,7 +9,7 @@
       "name": "welayout",
       "source": "./packages/claude-plugin",
       "description": "WeChat article formatter: convert Word or Markdown to WeChat Official Account HTML with inline styles, highlighted code, lists and tables the editor keeps, links as reference notes, sidebar preview and one-click copy. Runs locally.",
-      "version": "0.1.26",
+      "version": "0.1.27",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com",
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "version": "0.1.26"
+  "version": "0.1.27"
 }
